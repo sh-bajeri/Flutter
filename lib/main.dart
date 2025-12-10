@@ -1,12 +1,5 @@
 
-import "package:flutter/material.dart";
-
-
-//import 'SingleChild.dart';
-//import 'bottonbar1/Indexpage.dart';
-
-import 'Indexpage.dart';
-
+import 'package:flutter/material.dart';
 
 
 void main() {
@@ -21,7 +14,7 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
-        primarySwatch: Colors.blue,
+        primarySwatch: Colors.pink,
         fontFamily: 'Amiri',
         visualDensity: VisualDensity.adaptivePlatformDensity,
       ),
@@ -31,8 +24,7 @@ class MyApp extends StatelessWidget {
           child: child!,
         );
       },
-      home: const Indexpage(),
+      home: Textfild(),
     );
   }
 }
-
