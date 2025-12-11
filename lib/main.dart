@@ -1,38 +1,31 @@
-
-import "package:flutter/material.dart";
-
-
-//import 'SingleChild.dart';
-//import 'bottonbar1/Indexpage.dart';
-
-import 'Indexpage.dart';
-
-
+import 'package:flutter/material.dart';
 
 void main() {
-  runApp(const MyApp());
+  runApp(MyStatelessApp());
 }
 
-class MyApp extends StatelessWidget {
-  const MyApp({Key? key}) : super(key: key);
-
+class MyStatelessApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      debugShowCheckedModeBanner: false,
-      theme: ThemeData(
-        primarySwatch: Colors.blue,
-        fontFamily: 'Amiri',
-        visualDensity: VisualDensity.adaptivePlatformDensity,
+      home: Scaffold(
+        appBar: AppBar(
+          title: Text('Stateless Widget Example'),
+        ),
+        body: Center(
+          child: MyCustomWidget(),
+        ),
       ),
-      builder: (context, child) {
-        return Directionality(
-          textDirection: TextDirection.rtl,
-          child: child!,
-        );
-      },
-      home: const Indexpage(),
     );
   }
 }
 
+class MyCustomWidget extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) {
+    return Text(
+      'Hello, I am a Stateless Widget!',
+      style: TextStyle(fontSize: 30),color: colors.blue
+    );
+  }
+}
